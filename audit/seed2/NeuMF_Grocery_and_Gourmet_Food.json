@@ -1,0 +1,16 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "NeuMF",
+  "seed": 2,
+  "epochs": 16,
+  "best_epoch": 7,
+  "weight_sha256": "68d963ca8caf8a71568c2c17b4ea20677236a1514cf952a5deb47fd28a6cb0e3",
+  "dev_rows": 14681,
+  "dev_hits": 6856,
+  "dev_HR@10": 0.46699816,
+  "dev_NDCG@10": 0.28369412,
+  "test_rows": 14681,
+  "test_hits": 5978,
+  "test_HR@10": 0.40719297,
+  "test_NDCG@10": 0.23837371
+}

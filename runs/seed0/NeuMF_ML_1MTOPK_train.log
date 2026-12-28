@@ -1,0 +1,67 @@
+INFO:root:Namespace(model_name='NeuMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 21:03:25 ---------------------------------------------
+INFO:root:
+================================
+ Arguments          | Values    
+================================
+ batch_size         | 256      
+ data_appendix      |          
+ dataset            | ML_1MTOPK
+ dropout            | 0        
+ early_stop         | 10       
+ emb_size           | 64       
+ epoch              | 60       
+ eval_batch_size    | 256      
+ gpu                |          
+ l2                 | 0.0      
+ layers             | [64]     
+ lr                 | 0.001    
+ main_metric        | NDCG@10  
+ num_neg            | 1        
+ num_workers        | 0        
+ optimizer          | Adam     
+ pair_cpu           | 1        
+ random_seed        | 0        
+ save_final_results | 0        
+ test_all           | 0        
+ topk               | 10       
+================================
+INFO:root:Device: cpu
+INFO:root:Reading data from "data", dataset = "ML_1MTOPK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:#params: 1180736
+INFO:root:NeuMF(
+  (mf_u_embeddings): Embedding(6033, 64)
+  (mf_i_embeddings): Embedding(3126, 64)
+  (mlp_u_embeddings): Embedding(6033, 64)
+  (mlp_i_embeddings): Embedding(3126, 64)
+  (mlp): ModuleList(
+    (0): Linear(in_features=128, out_features=64, bias=True)
+  )
+  (dropout_layer): Dropout(p=0, inplace=False)
+  (prediction): Linear(in_features=128, out_features=1, bias=False)
+)
+INFO:root:CPU fused Adam, batched rejection sampling, one training negative
+INFO:root:Epoch 1     loss=0.3320 [26.2 s]	dev=(HR@10:0.5476,NDCG@10:0.3048) [0.5 s] *
+INFO:root:Epoch 2     loss=0.2300 [21.2 s]	dev=(HR@10:0.5578,NDCG@10:0.3162) [0.4 s] *
+INFO:root:Epoch 3     loss=0.1898 [31.6 s]	dev=(HR@10:0.5691,NDCG@10:0.3216) [0.4 s] *
+INFO:root:Epoch 4     loss=0.1674 [22.4 s]	dev=(HR@10:0.5570,NDCG@10:0.3109) [0.6 s]
+INFO:root:Epoch 5     loss=0.1522 [21.0 s]	dev=(HR@10:0.5527,NDCG@10:0.3107) [0.4 s]
+INFO:root:Epoch 6     loss=0.1402 [14.6 s]	dev=(HR@10:0.5546,NDCG@10:0.3152) [0.3 s]
+INFO:root:Epoch 7     loss=0.1313 [15.4 s]	dev=(HR@10:0.5433,NDCG@10:0.3074) [0.3 s]
+INFO:root:Epoch 8     loss=0.1242 [21.2 s]	dev=(HR@10:0.5492,NDCG@10:0.3126) [0.3 s]
+INFO:root:Epoch 9     loss=0.1173 [21.8 s]	dev=(HR@10:0.5265,NDCG@10:0.2910) [0.2 s]
+INFO:root:Epoch 10    loss=0.1129 [20.7 s]	dev=(HR@10:0.5242,NDCG@10:0.2921) [0.8 s]
+INFO:root:Epoch 11    loss=0.1086 [33.7 s]	dev=(HR@10:0.5238,NDCG@10:0.2935) [0.5 s]
+INFO:root:Epoch 12    loss=0.1040 [26.9 s]	dev=(HR@10:0.5308,NDCG@10:0.2986) [0.4 s]
+INFO:root:Early stop at 12 based on dev result.
+INFO:root:
+Best Iter(dev)=    3	 dev=(HR@10:0.5691,NDCG@10:0.3216) [281.9 s] 
+INFO:root:Load model from runs\seed0\NeuMF_ML_1MTOPK.pt
+INFO:root:
+Dev  After Training: (HR@10:0.5691,NDCG@10:0.3216)
+INFO:root:
+Test After Training: (HR@10:0.5487,NDCG@10:0.3087)
+INFO:root:
+--------------------------------------------- END: 2026-12-28 21:08:10 ---------------------------------------------

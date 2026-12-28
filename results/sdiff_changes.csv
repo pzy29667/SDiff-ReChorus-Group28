@@ -1,0 +1,9 @@
+﻿dataset,metric,reference,difference,relative_pct,sdiff_seed_wins,ties
+ML_1MTOPK,HR@10,BPRMF,-0.02052888,-3.750795,0,0
+ML_1MTOPK,HR@10,S-Diff (uniform),0.00568314,1.090585,3,0
+ML_1MTOPK,NDCG@10,BPRMF,-0.01081969,-3.457509,0,0
+ML_1MTOPK,NDCG@10,S-Diff (uniform),0.00291209,0.973287,3,0
+Grocery_and_Gourmet_Food,HR@10,BPRMF,0.00347388,0.81383,2,0
+Grocery_and_Gourmet_Food,HR@10,S-Diff (uniform),0.00708399,1.67373,3,0
+Grocery_and_Gourmet_Food,NDCG@10,BPRMF,-0.0050665,-2.002758,0,0
+Grocery_and_Gourmet_Food,NDCG@10,S-Diff (uniform),0.00550745,2.272027,3,0

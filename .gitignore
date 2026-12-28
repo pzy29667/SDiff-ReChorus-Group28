@@ -1,0 +1,8 @@
+data/
+smoke/
+__pycache__/
+*.py[cod]
+*.pt
+*.pkl
+*.previous
+.venv/

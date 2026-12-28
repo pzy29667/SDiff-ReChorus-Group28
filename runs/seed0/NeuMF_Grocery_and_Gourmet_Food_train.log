@@ -1,0 +1,70 @@
+INFO:root:Namespace(model_name='NeuMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 21:03:25 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 256                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 60                  
+ eval_batch_size    | 256                 
+ gpu                |                     
+ l2                 | 0.0                 
+ layers             | [64]                
+ lr                 | 0.001               
+ main_metric        | NDCG@10             
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ pair_cpu           | 1                   
+ random_seed        | 0                   
+ save_final_results | 0                   
+ test_all           | 0                   
+ topk               | 10                  
+===========================================
+INFO:root:Device: cpu
+INFO:root:Reading data from "data", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:#params: 3003072
+INFO:root:NeuMF(
+  (mf_u_embeddings): Embedding(14682, 64)
+  (mf_i_embeddings): Embedding(8714, 64)
+  (mlp_u_embeddings): Embedding(14682, 64)
+  (mlp_i_embeddings): Embedding(8714, 64)
+  (mlp): ModuleList(
+    (0): Linear(in_features=128, out_features=64, bias=True)
+  )
+  (dropout_layer): Dropout(p=0, inplace=False)
+  (prediction): Linear(in_features=128, out_features=1, bias=False)
+)
+INFO:root:CPU fused Adam, batched rejection sampling, one training negative
+INFO:root:Epoch 1     loss=0.5077 [13.8 s]	dev=(HR@10:0.3707,NDCG@10:0.2000) [2.3 s] *
+INFO:root:Epoch 2     loss=0.4390 [7.2 s]	dev=(HR@10:0.3816,NDCG@10:0.2092) [2.3 s] *
+INFO:root:Epoch 3     loss=0.3785 [7.5 s]	dev=(HR@10:0.4214,NDCG@10:0.2410) [2.5 s] *
+INFO:root:Epoch 4     loss=0.2671 [6.4 s]	dev=(HR@10:0.4546,NDCG@10:0.2690) [2.1 s] *
+INFO:root:Epoch 5     loss=0.1620 [8.0 s]	dev=(HR@10:0.4624,NDCG@10:0.2786) [5.0 s] *
+INFO:root:Epoch 6     loss=0.0985 [13.5 s]	dev=(HR@10:0.4619,NDCG@10:0.2824) [2.8 s] *
+INFO:root:Epoch 7     loss=0.0635 [7.4 s]	dev=(HR@10:0.4560,NDCG@10:0.2809) [2.1 s]
+INFO:root:Epoch 8     loss=0.0458 [7.1 s]	dev=(HR@10:0.4534,NDCG@10:0.2800) [2.1 s]
+INFO:root:Epoch 9     loss=0.0344 [9.3 s]	dev=(HR@10:0.4549,NDCG@10:0.2801) [2.4 s]
+INFO:root:Epoch 10    loss=0.0277 [6.2 s]	dev=(HR@10:0.4520,NDCG@10:0.2776) [2.7 s]
+INFO:root:Epoch 11    loss=0.0225 [6.2 s]	dev=(HR@10:0.4530,NDCG@10:0.2771) [2.2 s]
+INFO:root:Epoch 12    loss=0.0193 [6.4 s]	dev=(HR@10:0.4519,NDCG@10:0.2793) [1.3 s]
+INFO:root:Epoch 13    loss=0.0171 [3.8 s]	dev=(HR@10:0.4538,NDCG@10:0.2807) [1.6 s]
+INFO:root:Epoch 14    loss=0.0151 [4.3 s]	dev=(HR@10:0.4485,NDCG@10:0.2767) [1.7 s]
+INFO:root:Epoch 15    loss=0.0130 [4.0 s]	dev=(HR@10:0.4499,NDCG@10:0.2788) [1.7 s]
+INFO:root:Early stop at 15 based on dev result.
+INFO:root:
+Best Iter(dev)=    6	 dev=(HR@10:0.4619,NDCG@10:0.2824) [146.3 s] 
+INFO:root:Load model from runs\seed0\NeuMF_Grocery_and_Gourmet_Food.pt
+INFO:root:
+Dev  After Training: (HR@10:0.4619,NDCG@10:0.2824)
+INFO:root:
+Test After Training: (HR@10:0.4115,NDCG@10:0.2396)
+INFO:root:
+--------------------------------------------- END: 2026-12-28 21:06:02 ---------------------------------------------

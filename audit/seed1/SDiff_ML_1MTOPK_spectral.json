@@ -1,0 +1,16 @@
+{
+  "dataset": "ML_1MTOPK",
+  "schedule": "spectral",
+  "seed": 1,
+  "epochs": 13,
+  "best_epoch": 4,
+  "weight_sha256": "5c842bc05270200d65553694ebb66386f2a59bc1ab610cba44f68f3d2ebfd5e1",
+  "dev_rows": 2562,
+  "dev_hits": 1410,
+  "dev_HR@10": 0.55035129,
+  "dev_NDCG@10": 0.31329868,
+  "test_rows": 2874,
+  "test_hits": 1508,
+  "test_HR@10": 0.52470424,
+  "test_NDCG@10": 0.30160318
+}

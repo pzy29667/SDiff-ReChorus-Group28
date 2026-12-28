@@ -1,0 +1,25 @@
+﻿dataset,model,seed,top1,top3,rank4_to_10,top10
+ML_1MTOPK,BPRMF,0,374,797,774,1571
+ML_1MTOPK,BPRMF,1,402,804,790,1594
+ML_1MTOPK,BPRMF,2,394,791,763,1554
+ML_1MTOPK,NeuMF,0,357,809,768,1577
+ML_1MTOPK,NeuMF,1,369,772,810,1582
+ML_1MTOPK,NeuMF,2,353,737,790,1527
+ML_1MTOPK,S-Diff,0,380,795,734,1529
+ML_1MTOPK,S-Diff,1,391,764,744,1508
+ML_1MTOPK,S-Diff,2,371,767,738,1505
+ML_1MTOPK,S-Diff (uniform),0,367,775,722,1497
+ML_1MTOPK,S-Diff (uniform),1,389,763,740,1503
+ML_1MTOPK,S-Diff (uniform),2,368,770,723,1493
+Grocery_and_Gourmet_Food,BPRMF,0,1687,3435,2831,6266
+Grocery_and_Gourmet_Food,BPRMF,1,1661,3399,2922,6321
+Grocery_and_Gourmet_Food,BPRMF,2,1737,3427,2786,6213
+Grocery_and_Gourmet_Food,NeuMF,0,1545,3196,2845,6041
+Grocery_and_Gourmet_Food,NeuMF,1,1482,3171,2763,5934
+Grocery_and_Gourmet_Food,NeuMF,2,1535,3204,2774,5978
+Grocery_and_Gourmet_Food,S-Diff,0,1550,3291,3012,6303
+Grocery_and_Gourmet_Food,S-Diff,1,1567,3316,2983,6299
+Grocery_and_Gourmet_Food,S-Diff,2,1569,3296,3055,6351
+Grocery_and_Gourmet_Food,S-Diff (uniform),0,1504,3210,3005,6215
+Grocery_and_Gourmet_Food,S-Diff (uniform),1,1519,3194,3020,6214
+Grocery_and_Gourmet_Food,S-Diff (uniform),2,1491,3184,3028,6212

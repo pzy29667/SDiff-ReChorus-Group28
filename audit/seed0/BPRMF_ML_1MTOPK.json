@@ -1,0 +1,16 @@
+{
+  "dataset": "ML_1MTOPK",
+  "model": "BPRMF",
+  "seed": 0,
+  "epochs": 17,
+  "best_epoch": 8,
+  "weight_sha256": "432a363a9461df17a8bc8b347e60554dbaf3684afd6f6848b79a1a5947fce5a0",
+  "dev_rows": 2562,
+  "dev_hits": 1476,
+  "dev_HR@10": 0.57611241,
+  "dev_NDCG@10": 0.33335657,
+  "test_rows": 2874,
+  "test_hits": 1571,
+  "test_HR@10": 0.54662491,
+  "test_NDCG@10": 0.31015142
+}

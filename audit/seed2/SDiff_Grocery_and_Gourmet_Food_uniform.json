@@ -1,0 +1,16 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "schedule": "uniform",
+  "seed": 2,
+  "epochs": 60,
+  "best_epoch": 59,
+  "weight_sha256": "cae2315d6899c64abc2c8454d63204b9fe15ec7020125687d74eda111677a8d4",
+  "dev_rows": 14681,
+  "dev_hits": 6900,
+  "dev_HR@10": 0.46999523,
+  "dev_NDCG@10": 0.28886956,
+  "test_rows": 14681,
+  "test_hits": 6212,
+  "test_HR@10": 0.42313194,
+  "test_NDCG@10": 0.24157161
+}

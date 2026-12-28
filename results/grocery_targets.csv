@@ -1,0 +1,13 @@
+﻿seed,schedule,target_item,rows,hits,HR10,NDCG10
+0,spectral,seen,14511,6303,0.43436014,0.25016343
+0,spectral,unseen,170,0,0.0,0.0
+1,spectral,seen,14511,6299,0.43408449,0.25086242
+1,spectral,unseen,170,0,0.0,0.0
+2,spectral,seen,14511,6351,0.43766798,0.25141664
+2,spectral,unseen,170,0,0.0,0.0
+0,uniform,seen,14511,6215,0.42829578,0.24557114
+0,uniform,unseen,170,0,0.0,0.0
+1,uniform,seen,14511,6214,0.42822686,0.24575375
+1,uniform,unseen,170,0,0.0,0.0
+2,uniform,seen,14511,6212,0.42808904,0.24440168
+2,uniform,unseen,170,0,0.0,0.0

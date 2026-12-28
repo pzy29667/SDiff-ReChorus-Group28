@@ -1,0 +1,73 @@
+INFO:root:Namespace(model_name='SDiff', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 20:07:41 ---------------------------------------------
+INFO:root:
+================================
+ Arguments          | Values    
+================================
+ alpha_min          | 0.05     
+ batch_size         | 100      
+ data_appendix      |          
+ dataset            | ML_1MTOPK
+ dropout            | 0        
+ early_stop         | 10       
+ epoch              | 60       
+ eval_batch_size    | 256      
+ gpu                |          
+ l2                 | 0.0      
+ lr                 | 0.0001   
+ main_metric        | NDCG@10  
+ num_neg            | 1        
+ num_workers        | 0        
+ optimizer          | Adam     
+ random_seed        | 1        
+ save_final_results | 0        
+ schedule           | uniform  
+ sigma_max          | 0.5      
+ spectral_dim       | 200      
+ steps              | 5        
+ test_all           | 0        
+ topk               | 10       
+ width              | 256      
+================================
+INFO:root:Device: cpu
+INFO:root:Reading data from "data", dataset = "ML_1MTOPK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Frequency range 0.00000000 to 0.97632125
+INFO:root:#params: 257240
+INFO:root:SDiff(
+  (denoise): Denoiser(
+    (modulation): Linear(in_features=200, out_features=400, bias=True)
+    (mlp): Sequential(
+      (0): Linear(in_features=232, out_features=256, bias=True)
+      (1): SiLU()
+      (2): Linear(in_features=256, out_features=256, bias=True)
+      (3): SiLU()
+      (4): Linear(in_features=256, out_features=200, bias=True)
+    )
+  )
+)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.1773 [6.0 s]	dev=(HR@10:0.4481,NDCG@10:0.2559) [0.0 s] *
+INFO:root:Epoch 2     loss=0.1184 [0.9 s]	dev=(HR@10:0.5222,NDCG@10:0.2910) [0.1 s] *
+INFO:root:Epoch 3     loss=0.0984 [0.9 s]	dev=(HR@10:0.5351,NDCG@10:0.2990) [0.0 s] *
+INFO:root:Epoch 4     loss=0.0873 [0.9 s]	dev=(HR@10:0.5492,NDCG@10:0.3142) [0.0 s] *
+INFO:root:Epoch 5     loss=0.0771 [1.3 s]	dev=(HR@10:0.5461,NDCG@10:0.3102) [0.1 s]
+INFO:root:Epoch 6     loss=0.0706 [1.0 s]	dev=(HR@10:0.5394,NDCG@10:0.3051) [0.1 s]
+INFO:root:Epoch 7     loss=0.0657 [0.9 s]	dev=(HR@10:0.5390,NDCG@10:0.3048) [0.0 s]
+INFO:root:Epoch 8     loss=0.0618 [0.9 s]	dev=(HR@10:0.5398,NDCG@10:0.3054) [0.0 s]
+INFO:root:Epoch 9     loss=0.0591 [0.9 s]	dev=(HR@10:0.5371,NDCG@10:0.3025) [0.0 s]
+INFO:root:Epoch 10    loss=0.0571 [0.8 s]	dev=(HR@10:0.5343,NDCG@10:0.3061) [0.1 s]
+INFO:root:Epoch 11    loss=0.0543 [0.8 s]	dev=(HR@10:0.5324,NDCG@10:0.3047) [0.0 s]
+INFO:root:Epoch 12    loss=0.0534 [0.8 s]	dev=(HR@10:0.5332,NDCG@10:0.3040) [0.0 s]
+INFO:root:Epoch 13    loss=0.0514 [0.8 s]	dev=(HR@10:0.5386,NDCG@10:0.3062) [0.0 s]
+INFO:root:Early stop at 13 based on dev result.
+INFO:root:
+Best Iter(dev)=    4	 dev=(HR@10:0.5492,NDCG@10:0.3142) [17.5 s] 
+INFO:root:Load model from runs\seed1\SDiff_ML_1MTOPK_uniform.pt
+INFO:root:
+Dev  After Training: (HR@10:0.5492,NDCG@10:0.3142)
+INFO:root:
+Test After Training: (HR@10:0.5230,NDCG@10:0.3010)
+INFO:root:
+--------------------------------------------- END: 2026-12-28 20:08:05 ---------------------------------------------

@@ -1,0 +1,46 @@
+{
+  "ML_1MTOPK": {
+    "train": {
+      "rows": 568761,
+      "users": 6032,
+      "items": 3125,
+      "sha256_lf": "1b5ea2135ad1a113a8602715fc34928abdc7bb4c27e18745402815b988b233b3"
+    },
+    "dev": {
+      "rows": 2562,
+      "users": 214,
+      "items": 1198,
+      "sha256_lf": "43ad3c22adc3559dc72ffd3665de30e9d8d5719fc10d343eb77abbde38a42fab",
+      "rows_with_repeated_negatives": 0
+    },
+    "test": {
+      "rows": 2874,
+      "users": 226,
+      "items": 1260,
+      "sha256_lf": "2a85ae5e6e94c13805c5ccc8044d7fb4d4b292fc63f858c2f3858faa700cd4ec",
+      "rows_with_repeated_negatives": 0
+    }
+  },
+  "Grocery_and_Gourmet_Food": {
+    "train": {
+      "rows": 121892,
+      "users": 14681,
+      "items": 8687,
+      "sha256_lf": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4"
+    },
+    "dev": {
+      "rows": 14681,
+      "users": 14681,
+      "items": 5443,
+      "sha256_lf": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+      "rows_with_repeated_negatives": 6336
+    },
+    "test": {
+      "rows": 14681,
+      "users": 14681,
+      "items": 5230,
+      "sha256_lf": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4",
+      "rows_with_repeated_negatives": 6363
+    }
+  }
+}

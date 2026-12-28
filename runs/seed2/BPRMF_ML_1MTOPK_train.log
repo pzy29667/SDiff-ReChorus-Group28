@@ -1,0 +1,67 @@
+INFO:root:Namespace(model_name='BPRMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 21:12:14 ---------------------------------------------
+INFO:root:
+================================
+ Arguments          | Values    
+================================
+ batch_size         | 256      
+ data_appendix      |          
+ dataset            | ML_1MTOPK
+ dropout            | 0        
+ early_stop         | 10       
+ emb_size           | 64       
+ epoch              | 60       
+ eval_batch_size    | 256      
+ gpu                |          
+ l2                 | 0.0      
+ lr                 | 0.001    
+ main_metric        | NDCG@10  
+ num_neg            | 1        
+ num_workers        | 0        
+ optimizer          | Adam     
+ pair_cpu           | 1        
+ random_seed        | 2        
+ save_final_results | 0        
+ test_all           | 0        
+ topk               | 10       
+================================
+INFO:root:Device: cpu
+INFO:root:Reading data from "data", dataset = "ML_1MTOPK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:#params: 586176
+INFO:root:BPRMF(
+  (u_embeddings): Embedding(6033, 64)
+  (i_embeddings): Embedding(3126, 64)
+)
+INFO:root:CPU fused Adam, batched rejection sampling, one training negative
+INFO:root:Epoch 1     loss=0.4235 [18.1 s]	dev=(HR@10:0.5281,NDCG@10:0.2922) [0.1 s] *
+INFO:root:Epoch 2     loss=0.2895 [12.7 s]	dev=(HR@10:0.5383,NDCG@10:0.3022) [0.1 s] *
+INFO:root:Epoch 3     loss=0.2513 [12.2 s]	dev=(HR@10:0.5476,NDCG@10:0.3096) [0.1 s] *
+INFO:root:Epoch 4     loss=0.2254 [12.0 s]	dev=(HR@10:0.5601,NDCG@10:0.3177) [0.1 s] *
+INFO:root:Epoch 5     loss=0.2074 [12.5 s]	dev=(HR@10:0.5527,NDCG@10:0.3105) [0.1 s]
+INFO:root:Epoch 6     loss=0.1943 [13.0 s]	dev=(HR@10:0.5640,NDCG@10:0.3196) [0.1 s] *
+INFO:root:Epoch 7     loss=0.1847 [13.0 s]	dev=(HR@10:0.5601,NDCG@10:0.3194) [0.2 s]
+INFO:root:Epoch 8     loss=0.1772 [12.8 s]	dev=(HR@10:0.5660,NDCG@10:0.3218) [0.1 s] *
+INFO:root:Epoch 9     loss=0.1689 [11.7 s]	dev=(HR@10:0.5625,NDCG@10:0.3215) [0.1 s]
+INFO:root:Epoch 10    loss=0.1620 [10.2 s]	dev=(HR@10:0.5675,NDCG@10:0.3210) [0.1 s]
+INFO:root:Epoch 11    loss=0.1549 [12.4 s]	dev=(HR@10:0.5734,NDCG@10:0.3271) [0.1 s] *
+INFO:root:Epoch 12    loss=0.1490 [11.9 s]	dev=(HR@10:0.5691,NDCG@10:0.3236) [0.1 s]
+INFO:root:Epoch 13    loss=0.1433 [11.9 s]	dev=(HR@10:0.5660,NDCG@10:0.3245) [0.1 s]
+INFO:root:Epoch 14    loss=0.1379 [9.9 s]	dev=(HR@10:0.5609,NDCG@10:0.3198) [0.1 s]
+INFO:root:Epoch 15    loss=0.1310 [8.6 s]	dev=(HR@10:0.5554,NDCG@10:0.3202) [0.1 s]
+INFO:root:Epoch 16    loss=0.1281 [8.0 s]	dev=(HR@10:0.5609,NDCG@10:0.3203) [0.1 s]
+INFO:root:Epoch 17    loss=0.1228 [7.2 s]	dev=(HR@10:0.5546,NDCG@10:0.3166) [0.0 s]
+INFO:root:Epoch 18    loss=0.1177 [7.4 s]	dev=(HR@10:0.5613,NDCG@10:0.3191) [0.1 s]
+INFO:root:Epoch 19    loss=0.1143 [8.1 s]	dev=(HR@10:0.5617,NDCG@10:0.3195) [0.0 s]
+INFO:root:Epoch 20    loss=0.1105 [7.4 s]	dev=(HR@10:0.5578,NDCG@10:0.3151) [0.0 s]
+INFO:root:Early stop at 20 based on dev result.
+INFO:root:
+Best Iter(dev)=   11	 dev=(HR@10:0.5734,NDCG@10:0.3271) [222.7 s] 
+INFO:root:Load model from runs\seed2\BPRMF_ML_1MTOPK.pt
+INFO:root:
+Dev  After Training: (HR@10:0.5734,NDCG@10:0.3271)
+INFO:root:
+Test After Training: (HR@10:0.5407,NDCG@10:0.3104)
+INFO:root:
+--------------------------------------------- END: 2026-12-28 21:15:59 ---------------------------------------------

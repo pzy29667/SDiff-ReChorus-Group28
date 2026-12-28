@@ -1,0 +1,16 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "BPRMF",
+  "seed": 2,
+  "epochs": 35,
+  "best_epoch": 26,
+  "weight_sha256": "73c02de4d55f4248aa23ccf47ca63c6bf3a00b50a7ad131d6266aeabd6c25602",
+  "dev_rows": 14681,
+  "dev_hits": 7015,
+  "dev_HR@10": 0.47782849,
+  "dev_NDCG@10": 0.30316953,
+  "test_rows": 14681,
+  "test_hits": 6213,
+  "test_HR@10": 0.42320005,
+  "test_NDCG@10": 0.25317838
+}

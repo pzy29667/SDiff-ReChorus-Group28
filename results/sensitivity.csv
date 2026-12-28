@@ -1,0 +1,61 @@
+﻿dataset,model,seed,subset,n,HR10,NDCG10
+ML_1MTOPK,BPRMF,0,equal_user,226,0.57051928,0.32591009
+ML_1MTOPK,BPRMF,0,seen_item,2874,0.54662491,0.31015142
+ML_1MTOPK,BPRMF,1,equal_user,226,0.54778208,0.32269599
+ML_1MTOPK,BPRMF,1,seen_item,2874,0.5546277,0.31822627
+ML_1MTOPK,BPRMF,2,equal_user,226,0.53490034,0.31498572
+ML_1MTOPK,BPRMF,2,seen_item,2874,0.54070981,0.31042189
+ML_1MTOPK,NeuMF,0,equal_user,226,0.54304491,0.30868148
+ML_1MTOPK,NeuMF,0,seen_item,2874,0.5487126,0.30871779
+ML_1MTOPK,NeuMF,1,equal_user,226,0.54111384,0.30940252
+ML_1MTOPK,NeuMF,1,seen_item,2874,0.55045233,0.30884628
+ML_1MTOPK,NeuMF,2,equal_user,226,0.55456665,0.31902867
+ML_1MTOPK,NeuMF,2,seen_item,2874,0.53131524,0.29732983
+ML_1MTOPK,S-Diff,0,equal_user,226,0.52667981,0.30361898
+ML_1MTOPK,S-Diff,0,seen_item,2874,0.53201113,0.30573722
+ML_1MTOPK,S-Diff,1,equal_user,226,0.5070075,0.29464937
+ML_1MTOPK,S-Diff,1,seen_item,2874,0.52470424,0.30160318
+ML_1MTOPK,S-Diff,2,equal_user,226,0.50669163,0.29216072
+ML_1MTOPK,S-Diff,2,seen_item,2874,0.5236604,0.29900011
+ML_1MTOPK,S-Diff (uniform),0,equal_user,226,0.55385039,0.32328965
+ML_1MTOPK,S-Diff (uniform),0,seen_item,2874,0.52087683,0.29857927
+ML_1MTOPK,S-Diff (uniform),1,equal_user,226,0.50449528,0.2948861
+ML_1MTOPK,S-Diff (uniform),1,seen_item,2874,0.52296451,0.30101565
+ML_1MTOPK,S-Diff (uniform),2,equal_user,226,0.55349771,0.31701629
+ML_1MTOPK,S-Diff (uniform),2,seen_item,2874,0.51948504,0.29800932
+Grocery_and_Gourmet_Food,BPRMF,0,equal_user,14681,0.42681016,0.25262159
+Grocery_and_Gourmet_Food,BPRMF,0,seen_item,14511,0.43174144,0.25555657
+Grocery_and_Gourmet_Food,BPRMF,0,unseen_item,170,0.00588235,0.00209534
+Grocery_and_Gourmet_Food,BPRMF,1,equal_user,14681,0.4305565,0.25312905
+Grocery_and_Gourmet_Food,BPRMF,1,seen_item,14511,0.43546275,0.25605385
+Grocery_and_Gourmet_Food,BPRMF,1,unseen_item,170,0.01176471,0.00347115
+Grocery_and_Gourmet_Food,BPRMF,2,equal_user,14681,0.42320005,0.25317838
+Grocery_and_Gourmet_Food,BPRMF,2,seen_item,14511,0.42815795,0.25614443
+Grocery_and_Gourmet_Food,BPRMF,2,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,NeuMF,0,equal_user,14681,0.41148423,0.23956069
+Grocery_and_Gourmet_Food,NeuMF,0,seen_item,14511,0.41630487,0.24236721
+Grocery_and_Gourmet_Food,NeuMF,0,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,NeuMF,1,equal_user,14681,0.4041959,0.23510509
+Grocery_and_Gourmet_Food,NeuMF,1,seen_item,14511,0.40893116,0.2378594
+Grocery_and_Gourmet_Food,NeuMF,1,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,NeuMF,2,equal_user,14681,0.40719297,0.23837371
+Grocery_and_Gourmet_Food,NeuMF,2,seen_item,14511,0.41196334,0.24116632
+Grocery_and_Gourmet_Food,NeuMF,2,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,S-Diff,0,equal_user,14681,0.42933043,0.24726664
+Grocery_and_Gourmet_Food,S-Diff,0,seen_item,14511,0.43436014,0.25016343
+Grocery_and_Gourmet_Food,S-Diff,0,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,S-Diff,1,equal_user,14681,0.42905797,0.24795753
+Grocery_and_Gourmet_Food,S-Diff,1,seen_item,14511,0.43408449,0.25086242
+Grocery_and_Gourmet_Food,S-Diff,1,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,S-Diff,2,equal_user,14681,0.43259996,0.24850533
+Grocery_and_Gourmet_Food,S-Diff,2,seen_item,14511,0.43766798,0.25141664
+Grocery_and_Gourmet_Food,S-Diff,2,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,S-Diff (uniform),0,equal_user,14681,0.42333628,0.24272753
+Grocery_and_Gourmet_Food,S-Diff (uniform),0,seen_item,14511,0.42829578,0.24557114
+Grocery_and_Gourmet_Food,S-Diff (uniform),0,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,S-Diff (uniform),1,equal_user,14681,0.42326817,0.24290802
+Grocery_and_Gourmet_Food,S-Diff (uniform),1,seen_item,14511,0.42822686,0.24575375
+Grocery_and_Gourmet_Food,S-Diff (uniform),1,unseen_item,170,0.0,0.0
+Grocery_and_Gourmet_Food,S-Diff (uniform),2,equal_user,14681,0.42313194,0.24157161
+Grocery_and_Gourmet_Food,S-Diff (uniform),2,seen_item,14511,0.42808904,0.24440168
+Grocery_and_Gourmet_Food,S-Diff (uniform),2,unseen_item,170,0.0,0.0

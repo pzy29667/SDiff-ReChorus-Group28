@@ -1,0 +1,3 @@
+﻿dataset,users,items,train_rows,dev_rows,test_rows,test_users,max_test_rows_per_user,train_end_equals_test_start,train_unseen_item_rows
+ML_1MTOPK,6032,3125,568761,2562,2874,226,220,0,0
+Grocery_and_Gourmet_Food,14681,8713,121892,14681,14681,14681,1,2503,170

@@ -1,0 +1,16 @@
+{
+  "dataset": "ML_1MTOPK",
+  "model": "NeuMF",
+  "seed": 1,
+  "epochs": 13,
+  "best_epoch": 4,
+  "weight_sha256": "b1443933ba6d8934654c9fd7f0d3ca22d9d50bf8a955d36cbbffffcd069a3252",
+  "dev_rows": 2562,
+  "dev_hits": 1445,
+  "dev_HR@10": 0.56401249,
+  "dev_NDCG@10": 0.3165684,
+  "test_rows": 2874,
+  "test_hits": 1582,
+  "test_HR@10": 0.55045233,
+  "test_NDCG@10": 0.30884628
+}
